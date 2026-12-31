@@ -1,6 +1,6 @@
 ---
 name: activity-sweep
-description: Cross-check every open task in a task system against a second system of record, messages, and shared files. Produce a Summary / Review / Notes workbook with one row per activity: evidence, one next step, and whether the second source was checked. Use for a broad open-activity reconciliation. Read-only: never changes a system of record.
+description: "Cross-check every open task in a task system against a second system of record, messages, and shared files. Produce a Summary / Review / Notes workbook with one row per activity: evidence, one next step, and whether the second source was checked. Use for a broad open-activity reconciliation. Read-only: never changes a system of record."
 ---
 
 # Activity Sweep
